@@ -1,0 +1,515 @@
+{
+  "analysis": {
+    "audit_type": "distribution_and_outlier_sensitivity",
+    "columns": [
+      {
+        "bounded_numeric_sample_count": 415,
+        "column_id": "kpi2_presupuesto",
+        "location_and_scale": {
+          "interquartile_range": 0.1211,
+          "mean": 0.11543503139789939,
+          "median": 0.05,
+          "median_absolute_deviation": 0.0465277777777778,
+          "q1": 0.01345,
+          "q3": 0.13455,
+          "sample_standard_deviation": 0.19138524984446903
+        },
+        "missing_count": 2,
+        "nonnumeric_count": 0,
+        "numeric_count": 415,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 0.31620000000000004,
+          "iqr_fence_low": -0.16820000000000002,
+          "mean_without_iqr_fence_values": 0.06362881564986424,
+          "outside_iqr_fence_count_in_sample": 41,
+          "raw_minus_trimmed_mean": 0.04455955700740562,
+          "ten_percent_trimmed_mean": 0.07087547439049377,
+          "ten_percent_winsorized_mean": 0.08749766981213114,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "signed_log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "raw_skewness_moment": 2.9269251078923726,
+          "signed_log1p_skewness_moment": 2.39511340489378
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 415,
+        "column_id": "kpi6_impacto_actual",
+        "location_and_scale": {
+          "interquartile_range": 0.15,
+          "mean": 0.12358804257229394,
+          "median": 0.047,
+          "median_absolute_deviation": 0.047,
+          "q1": 0.0,
+          "q3": 0.15,
+          "sample_standard_deviation": 0.2411626690415164
+        },
+        "missing_count": 2,
+        "nonnumeric_count": 0,
+        "numeric_count": 415,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 0.375,
+          "iqr_fence_low": -0.22499999999999998,
+          "mean_without_iqr_fence_values": 0.06990986551815037,
+          "outside_iqr_fence_count_in_sample": 34,
+          "raw_minus_trimmed_mean": 0.04986301380994816,
+          "ten_percent_trimmed_mean": 0.07372502876234578,
+          "ten_percent_winsorized_mean": 0.09247140862135217,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "signed_log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "raw_skewness_moment": 4.416775997851358,
+          "signed_log1p_skewness_moment": 2.6525617252087166
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 413,
+        "column_id": "Nivel real",
+        "location_and_scale": {
+          "interquartile_range": 1.9777777777777779,
+          "mean": 3.493298612607953,
+          "median": 3.6753,
+          "median_absolute_deviation": 1.002477777777778,
+          "q1": 2.7,
+          "q3": 4.677777777777778,
+          "sample_standard_deviation": 1.4565145052728912
+        },
+        "missing_count": 4,
+        "nonnumeric_count": 0,
+        "numeric_count": 413,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 7.644444444444445,
+          "iqr_fence_low": -0.2666666666666666,
+          "mean_without_iqr_fence_values": 3.493298612607953,
+          "outside_iqr_fence_count_in_sample": 0,
+          "raw_minus_trimmed_mean": -0.05394604770213807,
+          "ten_percent_trimmed_mean": 3.547244660310091,
+          "ten_percent_winsorized_mean": 3.4653946309022765,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "log1p_skewness_moment": -0.9483434160631532,
+          "raw_skewness_moment": -0.4592413627325011
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 417,
+        "column_id": "Nivel real*",
+        "location_and_scale": {
+          "interquartile_range": 1.2222222222222219,
+          "mean": 4.412384758859579,
+          "median": 4.577777777777778,
+          "median_absolute_deviation": 0.5822222222222218,
+          "q1": 3.9,
+          "q3": 5.122222222222222,
+          "sample_standard_deviation": 0.9749559849208866
+        },
+        "missing_count": 0,
+        "nonnumeric_count": 0,
+        "numeric_count": 417,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 6.955555555555555,
+          "iqr_fence_low": 2.0666666666666673,
+          "mean_without_iqr_fence_values": 4.483356481481482,
+          "outside_iqr_fence_count_in_sample": 9,
+          "raw_minus_trimmed_mean": -0.08995023284854664,
+          "ten_percent_trimmed_mean": 4.502334991708126,
+          "ten_percent_winsorized_mean": 4.464185984545697,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "log1p_skewness_moment": -2.411626525313769,
+          "raw_skewness_moment": -1.0376227562060718
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 417,
+        "column_id": "Nivel potencial",
+        "location_and_scale": {
+          "interquartile_range": 1.1883500000000007,
+          "mean": 4.5578188309460845,
+          "median": 4.719664215686274,
+          "median_absolute_deviation": 0.5846753267973854,
+          "q1": 3.995916666666666,
+          "q3": 5.184266666666667,
+          "sample_standard_deviation": 0.8557031123067596
+        },
+        "missing_count": 0,
+        "nonnumeric_count": 0,
+        "numeric_count": 417,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 6.966791666666667,
+          "iqr_fence_low": 2.213391666666665,
+          "mean_without_iqr_fence_values": 4.6040696561165495,
+          "outside_iqr_fence_count_in_sample": 7,
+          "raw_minus_trimmed_mean": -0.07186404574134286,
+          "ten_percent_trimmed_mean": 4.629682876687427,
+          "ten_percent_winsorized_mean": 4.60074453722691,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "log1p_skewness_moment": -1.6138179376210797,
+          "raw_skewness_moment": -0.8538476270494336
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 409,
+        "column_id": "total_colab",
+        "location_and_scale": {
+          "interquartile_range": 3504.0,
+          "mean": 3612.0635819070903,
+          "median": 1264.0,
+          "median_absolute_deviation": 1026.0,
+          "q1": 365.0,
+          "q3": 3869.0,
+          "sample_standard_deviation": 6335.947935453378
+        },
+        "missing_count": 8,
+        "nonnumeric_count": 0,
+        "numeric_count": 409,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 9125.0,
+          "iqr_fence_low": -4891.0,
+          "mean_without_iqr_fence_values": 1773.0166343490305,
+          "outside_iqr_fence_count_in_sample": 48,
+          "raw_minus_trimmed_mean": 1435.9723964967561,
+          "ten_percent_trimmed_mean": 2176.091185410334,
+          "ten_percent_winsorized_mean": 2790.743276283619,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "log1p_skewness_moment": -0.5697011501730413,
+          "raw_skewness_moment": 3.749868886054736
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 361,
+        "column_id": "edad",
+        "location_and_scale": {
+          "interquartile_range": 12.0,
+          "mean": 42.62880886426593,
+          "median": 41.0,
+          "median_absolute_deviation": 6.0,
+          "q1": 36.0,
+          "q3": 48.0,
+          "sample_standard_deviation": 8.64649260744424
+        },
+        "missing_count": 50,
+        "nonnumeric_count": 6,
+        "numeric_count": 361,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 66.0,
+          "iqr_fence_low": 18.0,
+          "mean_without_iqr_fence_values": 42.62880886426593,
+          "outside_iqr_fence_count_in_sample": 0,
+          "raw_minus_trimmed_mean": 0.4523382760306305,
+          "ten_percent_trimmed_mean": 42.1764705882353,
+          "ten_percent_winsorized_mean": 42.4404432132964,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "log1p_skewness_moment": 0.02851347482909426,
+          "raw_skewness_moment": 0.4518216352550361
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 417,
+        "column_id": "selectividad_ideas_1",
+        "location_and_scale": {
+          "interquartile_range": 133.0,
+          "mean": 184.9568345323741,
+          "median": 53.0,
+          "median_absolute_deviation": 47.0,
+          "q1": 19.0,
+          "q3": 152.0,
+          "sample_standard_deviation": 534.9505126802654
+        },
+        "missing_count": 0,
+        "nonnumeric_count": 0,
+        "numeric_count": 417,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 351.5,
+          "iqr_fence_low": -180.5,
+          "mean_without_iqr_fence_values": 70.58310626702998,
+          "outside_iqr_fence_count_in_sample": 50,
+          "raw_minus_trimmed_mean": 97.00161065177709,
+          "ten_percent_trimmed_mean": 87.95522388059702,
+          "ten_percent_winsorized_mean": 112.7410071942446,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "log1p_skewness_moment": -0.2861244545084983,
+          "raw_skewness_moment": 8.887433474299534
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 385,
+        "column_id": "participacion",
+        "location_and_scale": {
+          "interquartile_range": 0.15734822999007048,
+          "mean": 0.16045513568799588,
+          "median": 0.0638930163447251,
+          "median_absolute_deviation": 0.05389793195999631,
+          "q1": 0.025133521834747,
+          "q3": 0.1824817518248175,
+          "sample_standard_deviation": 0.2313777966474177
+        },
+        "missing_count": 32,
+        "nonnumeric_count": 0,
+        "numeric_count": 385,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 0.4185040968099232,
+          "iqr_fence_low": -0.21088882315035873,
+          "mean_without_iqr_fence_values": 0.09159235868830852,
+          "outside_iqr_fence_count_in_sample": 40,
+          "raw_minus_trimmed_mean": 0.055586327772261454,
+          "ten_percent_trimmed_mean": 0.10486880791573443,
+          "ten_percent_winsorized_mean": 0.13090243735324736,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "log1p_skewness_moment": 1.9436875719131113,
+          "raw_skewness_moment": 2.3213461566891946
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 408,
+        "column_id": "pct_mujeres_total",
+        "location_and_scale": {
+          "interquartile_range": 0.3,
+          "mean": 7.617263876505924,
+          "median": 0.3267220259128386,
+          "median_absolute_deviation": 0.1352220259128386,
+          "q1": 0.2,
+          "q3": 0.5,
+          "sample_standard_deviation": 137.45100102127327
+        },
+        "missing_count": 9,
+        "nonnumeric_count": 0,
+        "numeric_count": 408,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 0.95,
+          "iqr_fence_low": -0.24999999999999994,
+          "mean_without_iqr_fence_values": 0.34788035053073585,
+          "outside_iqr_fence_count_in_sample": 4,
+          "raw_minus_trimmed_mean": 7.276796997903596,
+          "ten_percent_trimmed_mean": 0.340466878602328,
+          "ten_percent_winsorized_mean": 0.3443949416214793,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "log1p_skewness_moment": 10.622629798447626,
+          "raw_skewness_moment": 20.07753487105208
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 416,
+        "column_id": "*Proceso",
+        "location_and_scale": {
+          "interquartile_range": 1.1513888888888895,
+          "mean": 4.923331007030603,
+          "median": 5.133333333333333,
+          "median_absolute_deviation": 0.5166666666666662,
+          "q1": 4.433333333333333,
+          "q3": 5.584722222222222,
+          "sample_standard_deviation": 0.8218222588967508
+        },
+        "missing_count": 1,
+        "nonnumeric_count": 0,
+        "numeric_count": 416,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 7.311805555555557,
+          "iqr_fence_low": 2.7062499999999985,
+          "mean_without_iqr_fence_values": 4.979702781960847,
+          "outside_iqr_fence_count_in_sample": 9,
+          "raw_minus_trimmed_mean": -0.09904134503945095,
+          "ten_percent_trimmed_mean": 5.022372352070054,
+          "ten_percent_winsorized_mean": 4.974706541218637,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "log1p_skewness_moment": -1.4851124825286837,
+          "raw_skewness_moment": -1.0311511993278208
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 416,
+        "column_id": "*Estrategia",
+        "location_and_scale": {
+          "interquartile_range": 0.8250000000000002,
+          "mean": 5.280588942307692,
+          "median": 5.4,
+          "median_absolute_deviation": 0.4249999999999998,
+          "q1": 5.0,
+          "q3": 5.825,
+          "sample_standard_deviation": 0.6930183340628965
+        },
+        "missing_count": 1,
+        "nonnumeric_count": 0,
+        "numeric_count": 416,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 7.0625,
+          "iqr_fence_low": 3.7624999999999997,
+          "mean_without_iqr_fence_values": 5.371741854636592,
+          "outside_iqr_fence_count_in_sample": 17,
+          "raw_minus_trimmed_mean": -0.11828830320129047,
+          "ten_percent_trimmed_mean": 5.398877245508983,
+          "ten_percent_winsorized_mean": 5.3350360576923075,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "log1p_skewness_moment": -2.9871080788065747,
+          "raw_skewness_moment": -1.8135868571252096
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 366,
+        "column_id": "ROII",
+        "location_and_scale": {
+          "interquartile_range": 2.318371853194282,
+          "mean": 5.674774886599632,
+          "median": 1.0,
+          "median_absolute_deviation": 1.0,
+          "q1": 0.011404569569945507,
+          "q3": 2.3297764227642275,
+          "sample_standard_deviation": 42.544397960939655
+        },
+        "missing_count": 48,
+        "nonnumeric_count": 3,
+        "numeric_count": 366,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 5.80733420255565,
+          "iqr_fence_low": -3.466153210221477,
+          "mean_without_iqr_fence_values": 1.1285166151651265,
+          "outside_iqr_fence_count_in_sample": 40,
+          "raw_minus_trimmed_mean": 4.321513009164042,
+          "ten_percent_trimmed_mean": 1.3532618774355898,
+          "ten_percent_winsorized_mean": 1.7026005454721176,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "signed_log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "raw_skewness_moment": 16.064346447744867,
+          "signed_log1p_skewness_moment": 1.8917762826671671
+        }
+      },
+      {
+        "bounded_numeric_sample_count": 404,
+        "column_id": "graduados/ideas",
+        "location_and_scale": {
+          "interquartile_range": 0.2577112071517377,
+          "mean": 1.9775419568161963,
+          "median": 0.10810810810810811,
+          "median_absolute_deviation": 0.09511261935655588,
+          "q1": 0.02631578947368421,
+          "q3": 0.28402699662542186,
+          "sample_standard_deviation": 22.71792451163789
+        },
+        "missing_count": 9,
+        "nonnumeric_count": 4,
+        "numeric_count": 404,
+        "outlier_sensitivity": {
+          "iqr_fence_high": 0.6705938073530284,
+          "iqr_fence_low": -0.3602510212539223,
+          "mean_without_iqr_fence_values": 0.14990108805717584,
+          "outside_iqr_fence_count_in_sample": 26,
+          "raw_minus_trimmed_mean": 1.8276097336243262,
+          "ten_percent_trimmed_mean": 0.14993222319187002,
+          "ten_percent_winsorized_mean": 0.17172782255981656,
+          "values_were_not_deleted_or_modified": true
+        },
+        "sample_is_bounded": false,
+        "transformation_sensitivity": {
+          "candidate": "log1p",
+          "diagnostic_only": true,
+          "fit_on_training_data_only_if_later_adopted": true,
+          "log1p_skewness_moment": 7.451310095318466,
+          "raw_skewness_moment": 16.055737166823032
+        }
+      }
+    ],
+    "columns_skipped_by_default_limit": 0,
+    "interpretation": [
+      "IQR fences are descriptive flags, not deletion rules.",
+      "Transformation comparisons are exploratory diagnostics, not automatic recommendations.",
+      "No hypothesis tests, p-values, imputations, or causal claims are produced.",
+      "If later tests are run, define the hypothesis family and multiplicity procedure first."
+    ],
+    "numeric_columns_reported": 14,
+    "raw_values_emitted": false,
+    "row_limit_reached": false,
+    "rows_scanned": 417
+  },
+  "capability": {
+    "dependency": "Python standard library",
+    "depth": "bounded schema, aggregate profile, missingness, and sensitivity audit",
+    "format": "CSV",
+    "reference": "references/general_scientific_formats.md",
+    "suffix": ".csv",
+    "tier": "automated_core"
+  },
+  "decisions": {
+    "automatic_imputation": false,
+    "automatic_outlier_deletion": false,
+    "automatic_transformation": false,
+    "hypothesis_tests_run": 0
+  },
+  "schema_version": "1.1",
+  "security": {
+    "embedded_instructions_followed": false,
+    "file_text_is_untrusted_data": true,
+    "local_only": true,
+    "raw_values_and_paths_emitted": false
+  }
+}
